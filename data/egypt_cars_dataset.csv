@@ -1,0 +1,401 @@
+car_id,brand,model,trim,year,condition,mileage_km,price_egp,body_type,seats,transmission,fuel_type,fuel_consumption,engine_cc,horsepower,trunk_capacity_l,airbags,origin
+1,Suzuki,Swift,GL,2026,New,,850000,Hatchback,5,Manual,Petrol,5.4,1197,82,265,2,Imported
+2,Suzuki,Swift,GLX,2026,New,,975000,Hatchback,5,Automatic,Petrol,5.6,1197,82,265,4,Imported
+3,Suzuki,Dzire,GL,2026,New,,820000,Sedan,5,Manual,Petrol,5.3,1197,82,378,2,Imported
+4,Suzuki,Dzire,GLX,2026,New,,950000,Sedan,5,Automatic,Petrol,5.5,1197,82,378,4,Imported
+5,Suzuki,Ertiga,GL,2026,New,,1090000,MPV,7,Manual,Petrol,6.4,1462,103,209,2,Imported
+6,Suzuki,Ertiga,GLX,2026,New,,1250000,MPV,7,Automatic,Petrol,6.7,1462,103,209,4,Imported
+7,Suzuki,Fronx,GL,2026,New,,1150000,Crossover,5,Manual,Petrol,5.9,1197,90,308,4,Imported
+8,Suzuki,Fronx,GLX,2026,New,,1300000,Crossover,5,Automatic,Petrol,6.1,1197,90,308,6,Imported
+9,Kia,Picanto,LX,2026,New,,880000,Hatchback,5,Manual,Petrol,5.5,1248,84,255,2,Local assembly
+10,Kia,Picanto,GT Line,2026,New,,1050000,Hatchback,5,Automatic,Petrol,5.9,1248,84,255,4,Local assembly
+11,Kia,Soluto,LX,2026,New,,950000,Sedan,5,Manual,Petrol,6,1368,94,475,2,Local assembly
+12,Kia,Soluto,EX,2026,New,,1090000,Sedan,5,Automatic,Petrol,6.3,1368,94,475,4,Local assembly
+13,Kia,Cerato,LX,2026,New,,1450000,Sedan,5,Automatic,Petrol,6.9,1591,123,502,4,Local assembly
+14,Kia,Cerato,EX,2026,New,,1650000,Sedan,5,Automatic,Petrol,7,1591,123,502,6,Local assembly
+15,Kia,Sportage,Comfort,2026,New,,1950000,SUV,5,Automatic,Petrol,8.2,1598,177,543,6,Local assembly
+16,Kia,Sportage,Highline,2026,New,,2250000,SUV,5,Automatic,Petrol,8.4,1598,177,543,6,Local assembly
+17,Kia,Sonet,LX,2026,New,,1450000,Crossover,5,Automatic,Petrol,6.9,1497,115,392,4,Local assembly
+18,Kia,Sonet,EX,2026,New,,1600000,Crossover,5,Automatic,Petrol,7,1497,115,392,6,Local assembly
+19,Kia,Seltos,LX,2026,New,,1700000,Crossover,5,Automatic,Petrol,7.3,1497,115,433,4,Local assembly
+20,Kia,Seltos,GT Line,2026,New,,1980000,Crossover,5,Automatic,Petrol,7.9,1482,160,433,6,Local assembly
+21,Hyundai,Grand i10,Comfort,2026,New,,790000,Hatchback,5,Manual,Petrol,5.6,1197,83,256,2,Local assembly
+22,Hyundai,Grand i10,Premium,2026,New,,900000,Hatchback,5,Automatic,Petrol,5.9,1197,83,256,4,Local assembly
+23,Hyundai,Accent,GL,2026,New,,1150000,Sedan,5,Manual,Petrol,6.3,1591,123,470,2,Local assembly
+24,Hyundai,Accent,GLS,2026,New,,1350000,Sedan,5,Automatic,Petrol,6.6,1591,123,470,4,Local assembly
+25,Hyundai,Elantra,Smart,2026,New,,1650000,Sedan,5,Automatic,Petrol,6.9,1591,123,474,4,Local assembly
+26,Hyundai,Elantra,Comfort,2026,New,,1800000,Sedan,5,Automatic,Petrol,7,1591,123,474,6,Local assembly
+27,Hyundai,Elantra,Premium,2026,New,,2050000,Sedan,5,Automatic,Petrol,7.2,1999,152,474,6,Local assembly
+28,Hyundai,Tucson,Smart,2026,New,,2300000,SUV,5,Automatic,Petrol,7.9,1598,177,539,6,Local assembly
+29,Hyundai,Tucson,Premium,2026,New,,2650000,SUV,5,Automatic,Petrol,8.1,1598,177,539,6,Local assembly
+30,Hyundai,Creta,Smart,2026,New,,1700000,Crossover,5,Automatic,Petrol,7.4,1497,115,433,4,Local assembly
+31,Hyundai,Creta,Premium,2026,New,,1950000,Crossover,5,Automatic,Petrol,7.5,1497,115,433,6,Local assembly
+32,Hyundai,Venue,Comfort,2026,New,,1350000,Crossover,5,Automatic,Petrol,6.7,998,120,350,4,Imported
+33,Hyundai,Venue,Premium,2026,New,,1500000,Crossover,5,Automatic,Petrol,6.8,998,120,350,6,Imported
+34,Hyundai,Santa Fe,Premium,2026,New,,4100000,SUV,7,Automatic,Petrol,9.8,2497,281,130,7,Imported
+35,Hyundai,Ioniq 5,Long Range,2026,New,,2900000,Crossover,5,Automatic,Electric,17.5,,225,531,8,Imported
+36,Toyota,Corolla,Smart,2026,New,,1650000,Sedan,5,Automatic,Petrol,6.9,1598,122,470,4,Local assembly
+37,Toyota,Corolla,Comfort,2026,New,,1850000,Sedan,5,Automatic,Petrol,7.3,1987,169,470,6,Local assembly
+38,Toyota,Corolla,Hybrid,2026,New,,2250000,Sedan,5,Automatic,Hybrid,4.6,1798,122,470,7,Imported
+39,Toyota,Yaris,Comfort,2026,New,,1350000,Hatchback,5,Automatic,Petrol,6,1496,106,286,4,Imported
+40,Toyota,Yaris,Smart,2026,New,,1500000,Hatchback,5,Automatic,Petrol,6.1,1496,106,286,6,Imported
+41,Toyota,Raize,Comfort,2026,New,,1450000,Crossover,5,Automatic,Petrol,6.2,998,98,369,4,Imported
+42,Toyota,Raize,Premium,2026,New,,1650000,Crossover,5,Automatic,Petrol,6.3,998,98,369,6,Imported
+43,Toyota,Corolla Cross,Smart,2026,New,,2100000,Crossover,5,Automatic,Petrol,7.2,1798,140,487,6,Imported
+44,Toyota,Corolla Cross,Hybrid,2026,New,,2450000,Crossover,5,Automatic,Hybrid,4.8,1798,122,487,7,Imported
+45,Toyota,Fortuner,GX,2026,New,,3900000,SUV,7,Automatic,Petrol,9.8,2694,163,200,7,Imported
+46,Toyota,Fortuner,VXR,2026,New,,4400000,SUV,7,Automatic,Diesel,8,2755,201,200,7,Imported
+47,Toyota,RAV4,Adventure,2026,New,,3300000,SUV,5,Automatic,Petrol,8,1987,171,580,7,Imported
+48,Toyota,Hilux,Double Cab GL,2026,New,,2750000,Pickup,5,Manual,Diesel,8.4,2393,150,800,3,Imported
+49,Toyota,Hilux,Double Cab GLX,2026,New,,3300000,Pickup,5,Automatic,Diesel,8.6,2755,201,800,7,Imported
+50,Toyota,Camry,Elegance,2026,New,,2900000,Sedan,5,Automatic,Petrol,8.2,2487,203,493,7,Imported
+51,Toyota,Camry,Hybrid,2026,New,,3350000,Sedan,5,Automatic,Hybrid,5,2487,208,493,8,Imported
+52,Nissan,Sunny,Visia,2026,New,,1000000,Sedan,5,Manual,Petrol,6.3,1498,99,510,2,Local assembly
+53,Nissan,Sunny,Comfort,2026,New,,1180000,Sedan,5,Automatic,Petrol,6.5,1498,99,510,4,Local assembly
+54,Nissan,Sunny,Sport,2026,New,,1280000,Sedan,5,Automatic,Petrol,6.6,1498,99,510,6,Local assembly
+55,Nissan,Sentra,Comfort,2026,New,,1550000,Sedan,5,Automatic,Petrol,6.9,1598,118,428,6,Local assembly
+56,Nissan,Sentra,Top,2026,New,,1750000,Sedan,5,Automatic,Petrol,7,1598,118,428,6,Local assembly
+57,Nissan,Kicks,Comfort,2026,New,,1500000,Crossover,5,Automatic,Petrol,6.9,1598,118,432,4,Local assembly
+58,Nissan,Kicks,Top,2026,New,,1700000,Crossover,5,Automatic,Petrol,7,1598,118,432,6,Local assembly
+59,Nissan,Qashqai,Comfort,2026,New,,2350000,Crossover,5,Automatic,Petrol,7,1332,140,430,6,Imported
+60,Nissan,Qashqai,Top,2026,New,,2650000,Crossover,5,Automatic,Petrol,7.2,1332,158,430,6,Imported
+61,Nissan,X-Trail,Top,2026,New,,2950000,SUV,7,Automatic,Petrol,8.5,2488,171,565,7,Imported
+62,Nissan,Juke,Comfort,2026,New,,1650000,Crossover,5,Automatic,Petrol,6.7,999,114,422,6,Imported
+63,Chevrolet,Optra,LS,2026,New,,1050000,Sedan,5,Manual,Petrol,7.1,1598,108,400,2,Local assembly
+64,Chevrolet,Optra,LT,2026,New,,1230000,Sedan,5,Automatic,Petrol,7.4,1598,108,400,4,Local assembly
+65,Chevrolet,Groove,LT,2026,New,,1300000,Crossover,5,Automatic,Petrol,7.2,1498,105,380,4,Imported
+66,Chevrolet,Groove,Premier,2026,New,,1450000,Crossover,5,Automatic,Petrol,7.3,1498,105,380,6,Imported
+67,Chevrolet,Captiva,LT,2026,New,,1900000,SUV,7,Automatic,Petrol,8,1490,170,200,6,Imported
+68,Chevrolet,Captiva,Premier,2026,New,,2150000,SUV,7,Automatic,Petrol,8.2,1490,170,200,6,Imported
+69,Renault,Logan,Life,2026,New,,890000,Sedan,5,Manual,Petrol,6.3,1598,103,510,2,Local assembly
+70,Renault,Logan,Intens,2026,New,,1030000,Sedan,5,Automatic,Petrol,6.7,1598,103,510,4,Local assembly
+71,Renault,Sandero Stepway,Life,2026,New,,950000,Hatchback,5,Manual,Petrol,6.5,1598,103,328,2,Local assembly
+72,Renault,Sandero Stepway,Intens,2026,New,,1100000,Hatchback,5,Automatic,Petrol,6.8,1598,103,328,4,Local assembly
+73,Renault,Duster,Life,2026,New,,1350000,Crossover,5,Manual,Petrol,7.4,1598,114,445,2,Imported
+74,Renault,Duster,Intens,2026,New,,1600000,Crossover,5,Automatic,Petrol,6.9,1332,130,445,4,Imported
+75,Renault,Kardian,Evolution,2026,New,,1400000,Crossover,5,Automatic,Petrol,6.2,999,120,472,4,Imported
+76,Renault,Kardian,Techno,2026,New,,1550000,Crossover,5,Automatic,Petrol,6.3,999,120,472,6,Imported
+77,Renault,Captur,Techno,2026,New,,1950000,Crossover,5,Automatic,Petrol,6.5,1332,140,422,6,Imported
+78,Skoda,Fabia,Ambition,2026,New,,1350000,Hatchback,5,Automatic,Petrol,5.9,999,95,330,4,Imported
+79,Skoda,Octavia,Ambition,2026,New,,2100000,Sedan,5,Automatic,Petrol,6.2,1395,150,600,6,Imported
+80,Skoda,Octavia,Style,2026,New,,2350000,Sedan,5,Automatic,Petrol,6.3,1395,150,600,6,Imported
+81,Skoda,Octavia,Sportline,2026,New,,2550000,Sedan,5,Automatic,Petrol,6,1498,150,600,8,Imported
+82,Skoda,Kamiq,Ambition,2026,New,,2150000,Crossover,5,Automatic,Petrol,6.2,1498,150,400,6,Imported
+83,Skoda,Kamiq,Style,2026,New,,2400000,Crossover,5,Automatic,Petrol,6.3,1498,150,400,6,Imported
+84,Skoda,Karoq,Style,2026,New,,2900000,SUV,5,Automatic,Petrol,6.9,1498,150,521,6,Imported
+85,Skoda,Kodiaq,Ambition,2026,New,,3150000,SUV,7,Automatic,Petrol,7.3,1395,150,281,7,Imported
+86,Skoda,Kodiaq,Style,2026,New,,3650000,SUV,7,Automatic,Petrol,8.5,1984,190,281,8,Imported
+87,Skoda,Superb,Style,2026,New,,3300000,Sedan,5,Automatic,Petrol,6.9,1498,150,625,8,Imported
+88,MG,MG5,Std,2026,New,,1150000,Sedan,5,Automatic,Petrol,6.8,1498,114,401,2,Local assembly
+89,MG,MG5,Luxury,2026,New,,1300000,Sedan,5,Automatic,Petrol,6.9,1498,114,401,6,Local assembly
+90,MG,ZS,Comfort,2026,New,,1500000,Crossover,5,Automatic,Petrol,7,1498,114,448,4,Local assembly
+91,MG,ZS,Luxury,2026,New,,1700000,Crossover,5,Automatic,Petrol,7.1,1498,114,448,6,Local assembly
+92,MG,HS,Comfort,2026,New,,1950000,SUV,5,Automatic,Petrol,7.7,1490,162,463,6,Local assembly
+93,MG,HS,Luxury,2026,New,,2200000,SUV,5,Automatic,Petrol,7.9,1490,162,463,6,Local assembly
+94,MG,MG6,Luxury,2026,New,,1750000,Sedan,5,Automatic,Petrol,7.4,1490,162,486,6,Imported
+95,MG,MG4,Comfort,2026,New,,1600000,Hatchback,5,Automatic,Electric,15.5,,170,363,6,Imported
+96,MG,MG4,Luxury,2026,New,,1850000,Hatchback,5,Automatic,Electric,16,,201,363,6,Imported
+97,Chery,Arrizo 5,Comfort,2026,New,,1000000,Sedan,5,Automatic,Petrol,6.6,1498,113,450,4,Local assembly
+98,Chery,Arrizo 5,Luxury,2026,New,,1150000,Sedan,5,Automatic,Petrol,6.7,1498,113,450,6,Local assembly
+99,Chery,Tiggo 4 Pro,Comfort,2026,New,,1150000,Crossover,5,Automatic,Petrol,7.2,1498,113,400,4,Local assembly
+100,Chery,Tiggo 4 Pro,Luxury,2026,New,,1300000,Crossover,5,Automatic,Petrol,7.3,1498,113,400,6,Local assembly
+101,Chery,Tiggo 7 Pro,Comfort,2026,New,,1650000,Crossover,5,Automatic,Petrol,7.5,1498,147,475,6,Local assembly
+102,Chery,Tiggo 7 Pro,Luxury,2026,New,,1850000,Crossover,5,Automatic,Petrol,7.6,1498,147,475,6,Local assembly
+103,Chery,Tiggo 8 Pro,Luxury,2026,New,,2100000,SUV,7,Automatic,Petrol,8.3,1598,186,193,6,Local assembly
+104,Chery,Tiggo 8 Pro,Max,2026,New,,2350000,SUV,7,Automatic,Petrol,8.8,1998,245,193,7,Local assembly
+105,Chery,Omoda 5,Comfort,2026,New,,1650000,Crossover,5,Automatic,Petrol,7.4,1499,147,370,6,Imported
+106,Chery,Omoda 5,Luxury,2026,New,,1850000,Crossover,5,Automatic,Petrol,7.7,1598,186,370,6,Imported
+107,BYD,Seagull,Comfort,2026,New,,1050000,Hatchback,4,Automatic,Electric,12.5,,75,230,4,Imported
+108,BYD,Dolphin,Comfort,2026,New,,1350000,Hatchback,5,Automatic,Electric,14.5,,95,345,6,Imported
+109,BYD,Dolphin,Flagship,2026,New,,1550000,Hatchback,5,Automatic,Electric,15,,204,345,6,Imported
+110,BYD,Atto 3,Comfort,2026,New,,1800000,Crossover,5,Automatic,Electric,15.6,,204,440,7,Imported
+111,BYD,Atto 3,Design,2026,New,,1950000,Crossover,5,Automatic,Electric,15.8,,204,440,7,Imported
+112,BYD,Seal,Design,2026,New,,2400000,Sedan,5,Automatic,Electric,16.5,,313,400,8,Imported
+113,BYD,Song Plus DM-i,Premium,2026,New,,2100000,SUV,5,Automatic,Hybrid,4.5,1498,194,520,6,Imported
+114,Geely,Emgrand,Comfort,2026,New,,1050000,Sedan,5,Automatic,Petrol,6.6,1498,103,420,4,Local assembly
+115,Geely,Emgrand,Luxury,2026,New,,1250000,Sedan,5,Automatic,Petrol,6.7,1498,103,420,6,Local assembly
+116,Geely,Coolray,Comfort,2026,New,,1700000,Crossover,5,Automatic,Petrol,7,1477,177,330,6,Local assembly
+117,Geely,Coolray,Sport,2026,New,,1900000,Crossover,5,Automatic,Petrol,7.2,1477,177,330,6,Local assembly
+118,Geely,Starray,Premium,2026,New,,2250000,SUV,5,Automatic,Petrol,7.6,1499,181,450,6,Imported
+119,Geely,Monjaro,Flagship,2026,New,,3000000,SUV,7,Automatic,Petrol,8.9,1998,238,427,8,Imported
+120,Haval,Jolion,Comfort,2026,New,,1800000,Crossover,5,Automatic,Petrol,7.4,1498,143,430,6,Imported
+121,Haval,Jolion,Luxury,2026,New,,2000000,Crossover,5,Automatic,Petrol,7.5,1498,143,430,6,Imported
+122,Haval,H6,Premium,2026,New,,2500000,SUV,5,Automatic,Petrol,8.3,1998,224,600,6,Imported
+123,Haval,Dargo,Luxury,2026,New,,2750000,SUV,5,Automatic,Petrol,8.5,1998,224,500,6,Imported
+124,Haval,H6 HEV,Premium,2026,New,,2950000,SUV,5,Automatic,Hybrid,5.5,1498,240,600,6,Imported
+125,Jetour,X70 Plus,Comfort,2026,New,,1750000,SUV,5,Automatic,Petrol,8.3,1499,156,500,6,Imported
+126,Jetour,X70 Plus,Luxury,2026,New,,1900000,SUV,7,Automatic,Petrol,8.5,1499,156,290,6,Imported
+127,Jetour,X90 Plus,Luxury,2026,New,,2450000,SUV,7,Automatic,Petrol,9,1598,197,320,6,Imported
+128,Jetour,Dashing,Comfort,2026,New,,1950000,Crossover,5,Automatic,Petrol,7.5,1498,147,408,6,Imported
+129,Peugeot,301,Active,2026,New,,1050000,Sedan,5,Manual,Petrol,6.3,1587,115,506,2,Local assembly
+130,Peugeot,301,Allure,2026,New,,1300000,Sedan,5,Automatic,Petrol,6.6,1587,115,506,4,Local assembly
+131,Peugeot,2008,Active,2026,New,,1950000,Crossover,5,Automatic,Petrol,6.4,1199,130,434,6,Imported
+132,Peugeot,2008,GT,2026,New,,2250000,Crossover,5,Automatic,Petrol,6.5,1199,130,434,6,Imported
+133,Peugeot,3008,Allure,2026,New,,2900000,SUV,5,Automatic,Petrol,6.7,1598,165,520,6,Imported
+134,Mitsubishi,Attrage,GL,2026,New,,1000000,Sedan,5,Manual,Petrol,5.4,1193,78,450,2,Imported
+135,Mitsubishi,Attrage,GLS,2026,New,,1130000,Sedan,5,Automatic,Petrol,5.6,1193,78,450,4,Imported
+136,Mitsubishi,Xpander,GLS,2026,New,,1400000,MPV,7,Automatic,Petrol,7.1,1499,103,135,2,Imported
+137,Mitsubishi,Xpander,Cross,2026,New,,1650000,MPV,7,Automatic,Petrol,7.3,1499,103,135,4,Imported
+138,Mitsubishi,ASX,Highline,2026,New,,2000000,Crossover,5,Automatic,Petrol,7.6,1998,154,393,6,Imported
+139,Mitsubishi,Outlander,Highline,2026,New,,3000000,SUV,7,Automatic,Petrol,8.2,2360,165,128,7,Imported
+140,Mitsubishi,Eclipse Cross,Highline,2026,New,,2450000,Crossover,5,Automatic,Petrol,7.5,1499,163,341,7,Imported
+141,Changan,Alsvin,Comfort,2026,New,,900000,Sedan,5,Manual,Petrol,6.2,1498,107,420,2,Imported
+142,Changan,Alsvin,Luxury,2026,New,,1050000,Sedan,5,Automatic,Petrol,6.4,1498,107,420,4,Imported
+143,Changan,CS35 Plus,Comfort,2026,New,,1450000,Crossover,5,Automatic,Petrol,7.2,1397,156,340,4,Imported
+144,Changan,CS35 Plus,Luxury,2026,New,,1600000,Crossover,5,Automatic,Petrol,7.3,1397,156,340,6,Imported
+145,Changan,CS75 Plus,Luxury,2026,New,,2000000,SUV,5,Automatic,Petrol,7.9,1498,181,400,6,Imported
+146,Changan,Uni-T,Sport,2026,New,,2050000,Crossover,5,Automatic,Petrol,7.6,1498,188,380,6,Imported
+147,Jaecoo,J7,Comfort,2026,New,,1900000,Crossover,5,Automatic,Petrol,8.1,1598,186,400,6,Imported
+148,Jaecoo,J7,Luxury,2026,New,,2150000,Crossover,5,Automatic,Petrol,8.2,1598,186,400,6,Imported
+149,DFSK,580,Comfort,2026,New,,1350000,SUV,7,Manual,Petrol,8.9,1498,150,400,4,Imported
+150,DFSK,580,Luxury,2026,New,,1500000,SUV,7,Automatic,Petrol,9.1,1498,150,400,6,Imported
+151,Lada,Granta,Classic,2026,New,,680000,Sedan,5,Manual,Petrol,6.8,1596,98,480,2,Imported
+152,Lada,Vesta,Comfort,2026,New,,790000,Sedan,5,Manual,Petrol,7,1596,106,480,2,Imported
+153,Fiat,Tipo,Easy,2026,New,,1200000,Sedan,5,Manual,Petrol,6.4,1598,110,520,4,Local assembly
+154,Fiat,Tipo,Lounge,2026,New,,1350000,Sedan,5,Automatic,Petrol,6.7,1598,110,520,6,Local assembly
+155,Ford,Territory,Trend,2026,New,,2000000,Crossover,5,Automatic,Petrol,7.3,1498,143,448,6,Imported
+156,Ford,Territory,Titanium,2026,New,,2250000,Crossover,5,Automatic,Petrol,7.4,1498,143,448,6,Imported
+157,Volkswagen,Tiguan,Comfortline,2026,New,,2900000,SUV,5,Automatic,Petrol,7.6,1395,150,615,6,Imported
+158,Volkswagen,Tiguan,R-Line,2026,New,,3300000,SUV,5,Automatic,Petrol,8.4,1984,180,615,8,Imported
+159,BMW,320i,Executive,2026,New,,3900000,Sedan,5,Automatic,Petrol,6.4,1998,184,480,7,Imported
+160,BMW,520i,Executive,2026,New,,5100000,Sedan,5,Automatic,Petrol,6.9,1998,184,530,8,Imported
+161,BMW,X1,sDrive18i,2026,New,,3700000,Crossover,5,Automatic,Petrol,6.6,1499,136,540,6,Imported
+162,BMW,X3,sDrive20i,2026,New,,5200000,SUV,5,Automatic,Petrol,7.4,1998,184,550,6,Imported
+163,BMW,iX1,xDrive30,2026,New,,4100000,Crossover,5,Automatic,Electric,17,,313,490,8,Imported
+164,Mercedes-Benz,C180,Avantgarde,2026,New,,4300000,Sedan,5,Automatic,Petrol,6.6,1496,170,455,7,Imported
+165,Mercedes-Benz,C200,AMG Line,2026,New,,4900000,Sedan,5,Automatic,Petrol,6.7,1496,204,455,7,Imported
+166,Mercedes-Benz,GLA 200,Style,2026,New,,4600000,Crossover,5,Automatic,Petrol,6.8,1332,163,425,6,Imported
+167,Mercedes-Benz,E200,Avantgarde,2026,New,,5800000,Sedan,5,Automatic,Petrol,7,1991,197,540,8,Imported
+168,Mercedes-Benz,GLC 200,AMG Line,2026,New,,6300000,SUV,5,Automatic,Petrol,7.5,1999,204,620,7,Imported
+169,BMW,320i,M Sport,2026,New,,4400000,Sedan,5,Automatic,Petrol,6.5,1998,184,480,8,Imported
+170,Audi,A4,Advanced,2026,New,,4200000,Sedan,5,Automatic,Petrol,6.3,1984,204,460,7,Imported
+171,Mercedes-Benz,CLA 200,Progressive,2026,New,,4500000,Sedan,5,Automatic,Petrol,6.1,1332,163,460,7,Imported
+172,Kia,Picanto,GT Line,2025,New,,1010000,Hatchback,5,Automatic,Petrol,5.9,1248,84,255,4,Local assembly
+173,Geely,Emgrand,Comfort,2025,New,,980000,Sedan,5,Automatic,Petrol,6.6,1498,103,420,4,Local assembly
+174,Jetour,X90 Plus,Luxury,2025,New,,2315000,SUV,7,Automatic,Petrol,9,1598,197,320,6,Imported
+175,MG,HS,Comfort,2025,New,,1860000,SUV,5,Automatic,Petrol,7.7,1490,162,463,6,Local assembly
+176,Skoda,Octavia,Style,2025,New,,2245000,Sedan,5,Automatic,Petrol,6.3,1395,150,600,6,Imported
+177,Kia,Sonet,LX,2025,New,,1355000,Crossover,5,Automatic,Petrol,6.9,1497,115,392,4,Local assembly
+178,MG,ZS,Comfort,2025,New,,1400000,Crossover,5,Automatic,Petrol,7,1498,114,448,4,Local assembly
+179,MG,MG6,Luxury,2025,New,,1665000,Sedan,5,Automatic,Petrol,7.4,1490,162,486,6,Imported
+180,Peugeot,301,Active,2025,New,,995000,Sedan,5,Manual,Petrol,6.3,1587,115,506,2,Local assembly
+181,Chery,Tiggo 4 Pro,Comfort,2025,New,,1085000,Crossover,5,Automatic,Petrol,7.2,1498,113,400,4,Local assembly
+182,Geely,Coolray,Comfort,2025,New,,1610000,Crossover,5,Automatic,Petrol,7,1477,177,330,6,Local assembly
+183,Hyundai,Accent,GL,2025,New,,1085000,Sedan,5,Manual,Petrol,6.3,1591,123,470,2,Local assembly
+184,Hyundai,Venue,Premium,2025,New,,1405000,Crossover,5,Automatic,Petrol,6.8,998,120,350,6,Imported
+185,Jetour,X70 Plus,Comfort,2025,New,,1655000,SUV,5,Automatic,Petrol,8.3,1499,156,500,6,Imported
+186,Toyota,Corolla,Comfort,2025,New,,1775000,Sedan,5,Automatic,Petrol,7.3,1987,169,470,6,Local assembly
+187,Nissan,Qashqai,Comfort,2025,New,,2235000,Crossover,5,Automatic,Petrol,7,1332,140,430,6,Imported
+188,Skoda,Octavia,Sportline,2025,New,,2380000,Sedan,5,Automatic,Petrol,6,1498,150,600,8,Imported
+189,DFSK,580,Comfort,2025,New,,1290000,SUV,7,Manual,Petrol,8.9,1498,150,400,4,Imported
+190,Geely,Starray,Premium,2025,New,,2145000,SUV,5,Automatic,Petrol,7.6,1499,181,450,6,Imported
+191,Renault,Duster,Life,2025,New,,1285000,Crossover,5,Manual,Petrol,7.4,1598,114,445,2,Imported
+192,Jetour,X70 Plus,Luxury,2025,New,,1785000,SUV,7,Automatic,Petrol,8.5,1499,156,290,6,Imported
+193,Suzuki,Dzire,GL,2025,New,,770000,Sedan,5,Manual,Petrol,5.3,1197,82,378,2,Imported
+194,Peugeot,2008,Active,2025,New,,1825000,Crossover,5,Automatic,Petrol,6.4,1199,130,434,6,Imported
+195,Peugeot,301,Allure,2025,New,,1210000,Sedan,5,Automatic,Petrol,6.6,1587,115,506,4,Local assembly
+196,Toyota,Raize,Comfort,2025,New,,1380000,Crossover,5,Automatic,Petrol,6.2,998,98,369,4,Imported
+197,Chery,Tiggo 7 Pro,Luxury,2025,New,,1760000,Crossover,5,Automatic,Petrol,7.6,1498,147,475,6,Local assembly
+198,Suzuki,Fronx,GLX,2025,New,,1245000,Crossover,5,Automatic,Petrol,6.1,1197,90,308,6,Imported
+199,Suzuki,Swift,GLX,2025,New,,930000,Hatchback,5,Automatic,Petrol,5.6,1197,82,265,4,Imported
+200,Chery,Tiggo 8 Pro,Max,2025,New,,2220000,SUV,7,Automatic,Petrol,8.8,1998,245,193,7,Local assembly
+201,Kia,Sonet,LX,2025,Used,15000,1290000,Crossover,5,Automatic,Petrol,6.9,1497,115,392,4,Local assembly
+202,Skoda,Octavia,Sportline,2019,Used,74000,1305000,Sedan,5,Automatic,Petrol,6,1498,150,600,8,Imported
+203,Ford,Territory,Titanium,2022,Used,56000,1595000,Crossover,5,Automatic,Petrol,7.4,1498,143,448,6,Imported
+204,Kia,Sonet,EX,2022,Used,69000,1170000,Crossover,5,Automatic,Petrol,7,1497,115,392,6,Local assembly
+205,Toyota,Raize,Premium,2020,Used,88000,910000,Crossover,5,Automatic,Petrol,6.3,998,98,369,6,Imported
+206,Kia,Cerato,EX,2024,Used,38000,1440000,Sedan,5,Automatic,Petrol,7,1591,123,502,6,Local assembly
+207,Renault,Logan,Intens,2019,Used,96000,510000,Sedan,5,Automatic,Petrol,6.7,1598,103,510,4,Local assembly
+208,Renault,Sandero Stepway,Intens,2021,Used,75000,695000,Hatchback,5,Automatic,Petrol,6.8,1598,103,328,4,Local assembly
+209,BMW,520i,Executive,2025,Used,16000,4785000,Sedan,5,Automatic,Petrol,6.9,1998,184,530,8,Imported
+210,Chery,Tiggo 8 Pro,Luxury,2024,Used,31000,1870000,SUV,7,Automatic,Petrol,8.3,1598,186,193,6,Local assembly
+211,Nissan,Kicks,Top,2025,Used,11000,1540000,Crossover,5,Automatic,Petrol,7,1598,118,432,6,Local assembly
+212,Kia,Soluto,EX,2019,Used,79000,575000,Sedan,5,Automatic,Petrol,6.3,1368,94,475,4,Local assembly
+213,Hyundai,Creta,Premium,2018,Used,77000,960000,Crossover,5,Automatic,Petrol,7.5,1497,115,433,6,Local assembly
+214,Mitsubishi,Attrage,GL,2018,Used,94000,480000,Sedan,5,Manual,Petrol,5.4,1193,78,450,2,Imported
+215,Chevrolet,Optra,LT,2025,Used,18000,1070000,Sedan,5,Automatic,Petrol,7.4,1598,108,400,4,Local assembly
+216,Renault,Kardian,Evolution,2025,Used,14000,1235000,Crossover,5,Automatic,Petrol,6.2,999,120,472,4,Imported
+217,Nissan,Sunny,Sport,2018,Used,106000,585000,Sedan,5,Automatic,Petrol,6.6,1498,99,510,6,Local assembly
+218,Nissan,Kicks,Comfort,2024,Used,19000,1315000,Crossover,5,Automatic,Petrol,6.9,1598,118,432,4,Local assembly
+219,MG,ZS,Luxury,2024,Used,26000,1360000,Crossover,5,Automatic,Petrol,7.1,1498,114,448,6,Local assembly
+220,Toyota,Fortuner,VXR,2018,Used,87000,2050000,SUV,7,Automatic,Diesel,8,2755,201,200,7,Imported
+221,Nissan,Qashqai,Top,2023,Used,41000,1965000,Crossover,5,Automatic,Petrol,7.2,1332,158,430,6,Imported
+222,Mitsubishi,Xpander,Cross,2019,Used,123000,850000,MPV,7,Automatic,Petrol,7.3,1499,103,135,4,Imported
+223,Renault,Sandero Stepway,Intens,2017,Used,130000,495000,Hatchback,5,Automatic,Petrol,6.8,1598,103,328,4,Local assembly
+224,Suzuki,Dzire,GLX,2018,Used,140000,480000,Sedan,5,Automatic,Petrol,5.5,1197,82,378,4,Imported
+225,Hyundai,Elantra,Smart,2024,Used,35000,1385000,Sedan,5,Automatic,Petrol,6.9,1591,123,474,4,Local assembly
+226,Changan,CS35 Plus,Comfort,2022,Used,75000,1000000,Crossover,5,Automatic,Petrol,7.2,1397,156,340,4,Imported
+227,Toyota,Corolla,Comfort,2024,Used,32000,1515000,Sedan,5,Automatic,Petrol,7.3,1987,169,470,6,Local assembly
+228,BYD,Seagull,Comfort,2025,Used,14000,975000,Hatchback,4,Automatic,Electric,12.5,,75,230,4,Imported
+229,Hyundai,Elantra,Premium,2020,Used,89000,1235000,Sedan,5,Automatic,Petrol,7.2,1999,152,474,6,Local assembly
+230,Renault,Sandero Stepway,Life,2022,Used,59000,630000,Hatchback,5,Manual,Petrol,6.5,1598,103,328,2,Local assembly
+231,Chevrolet,Groove,Premier,2025,Used,19000,1265000,Crossover,5,Automatic,Petrol,7.3,1498,105,380,6,Imported
+232,Kia,Cerato,EX,2019,Used,68000,815000,Sedan,5,Automatic,Petrol,7,1591,123,502,6,Local assembly
+233,Mitsubishi,Attrage,GLS,2023,Used,54000,830000,Sedan,5,Automatic,Petrol,5.6,1193,78,450,4,Imported
+234,Hyundai,Santa Fe,Premium,2017,Used,119000,1830000,SUV,7,Automatic,Petrol,9.8,2497,281,130,7,Imported
+235,Renault,Kardian,Techno,2025,Used,11000,1485000,Crossover,5,Automatic,Petrol,6.3,999,120,472,6,Imported
+236,Chery,Tiggo 8 Pro,Max,2022,Used,41000,1600000,SUV,7,Automatic,Petrol,8.8,1998,245,193,7,Local assembly
+237,MG,MG5,Luxury,2022,Used,66000,890000,Sedan,5,Automatic,Petrol,6.9,1498,114,401,6,Local assembly
+238,Kia,Cerato,LX,2024,Used,29000,1235000,Sedan,5,Automatic,Petrol,6.9,1591,123,502,4,Local assembly
+239,Kia,Sportage,Highline,2025,Used,12000,1975000,SUV,5,Automatic,Petrol,8.4,1598,177,543,6,Local assembly
+240,Lada,Vesta,Comfort,2018,Used,102000,395000,Sedan,5,Manual,Petrol,7,1596,106,480,2,Imported
+241,Hyundai,Accent,GL,2025,Used,15000,1070000,Sedan,5,Manual,Petrol,6.3,1591,123,470,2,Local assembly
+242,Mercedes-Benz,GLC 200,AMG Line,2025,Used,17000,5395000,SUV,5,Automatic,Petrol,7.5,1999,204,620,7,Imported
+243,Toyota,Raize,Comfort,2025,Used,18000,1255000,Crossover,5,Automatic,Petrol,6.2,998,98,369,4,Imported
+244,Toyota,Corolla,Comfort,2018,Used,84000,915000,Sedan,5,Automatic,Petrol,7.3,1987,169,470,6,Local assembly
+245,Toyota,Yaris,Comfort,2020,Used,66000,790000,Hatchback,5,Automatic,Petrol,6,1496,106,286,4,Imported
+246,Skoda,Kodiaq,Style,2021,Used,58000,2300000,SUV,7,Automatic,Petrol,8.5,1984,190,281,8,Imported
+247,Changan,CS35 Plus,Luxury,2021,Used,66000,960000,Crossover,5,Automatic,Petrol,7.3,1397,156,340,6,Imported
+248,Toyota,Corolla,Hybrid,2019,Used,72000,1145000,Sedan,5,Automatic,Hybrid,4.6,1798,122,470,7,Imported
+249,Mercedes-Benz,C200,AMG Line,2019,Used,102000,2620000,Sedan,5,Automatic,Petrol,6.7,1496,204,455,7,Imported
+250,Nissan,Kicks,Comfort,2017,Used,166000,630000,Crossover,5,Automatic,Petrol,6.9,1598,118,432,4,Local assembly
+251,Chery,Arrizo 5,Luxury,2020,Used,104000,660000,Sedan,5,Automatic,Petrol,6.7,1498,113,450,6,Local assembly
+252,Renault,Kardian,Techno,2024,Used,19000,1290000,Crossover,5,Automatic,Petrol,6.3,999,120,472,6,Imported
+253,Toyota,Hilux,Double Cab GLX,2017,Used,100000,1520000,Pickup,5,Automatic,Diesel,8.6,2755,201,800,7,Imported
+254,Hyundai,Ioniq 5,Long Range,2021,Used,73000,1795000,Crossover,5,Automatic,Electric,17.5,,225,531,8,Imported
+255,Mitsubishi,Xpander,Cross,2020,Used,68000,990000,MPV,7,Automatic,Petrol,7.3,1499,103,135,4,Imported
+256,Hyundai,Accent,GLS,2019,Used,65000,735000,Sedan,5,Automatic,Petrol,6.6,1591,123,470,4,Local assembly
+257,BYD,Dolphin,Comfort,2024,Used,26000,1170000,Hatchback,5,Automatic,Electric,14.5,,95,345,6,Imported
+258,MG,MG6,Luxury,2024,Used,23000,1525000,Sedan,5,Automatic,Petrol,7.4,1490,162,486,6,Imported
+259,Geely,Monjaro,Flagship,2023,Used,28000,2275000,SUV,7,Automatic,Petrol,8.9,1998,238,427,8,Imported
+260,Nissan,Juke,Comfort,2021,Used,68000,1080000,Crossover,5,Automatic,Petrol,6.7,999,114,422,6,Imported
+261,Toyota,Raize,Premium,2021,Used,78000,1005000,Crossover,5,Automatic,Petrol,6.3,998,98,369,6,Imported
+262,Nissan,Sunny,Comfort,2021,Used,93000,775000,Sedan,5,Automatic,Petrol,6.5,1498,99,510,4,Local assembly
+263,Toyota,Yaris,Comfort,2025,Used,19000,1215000,Hatchback,5,Automatic,Petrol,6,1496,106,286,4,Imported
+264,Renault,Sandero Stepway,Life,2017,Used,168000,400000,Hatchback,5,Manual,Petrol,6.5,1598,103,328,2,Local assembly
+265,Hyundai,Elantra,Comfort,2021,Used,75000,1070000,Sedan,5,Automatic,Petrol,7,1591,123,474,6,Local assembly
+266,Toyota,RAV4,Adventure,2022,Used,75000,2290000,SUV,5,Automatic,Petrol,8,1987,171,580,7,Imported
+267,Kia,Sonet,EX,2024,Used,19000,1295000,Crossover,5,Automatic,Petrol,7,1497,115,392,6,Local assembly
+268,DFSK,580,Luxury,2023,Used,55000,1180000,SUV,7,Automatic,Petrol,9.1,1498,150,400,6,Imported
+269,BYD,Dolphin,Comfort,2023,Used,29000,1025000,Hatchback,5,Automatic,Electric,14.5,,95,345,6,Imported
+270,MG,HS,Luxury,2021,Used,78000,1405000,SUV,5,Automatic,Petrol,7.9,1490,162,463,6,Local assembly
+271,Kia,Seltos,LX,2021,Used,78000,1070000,Crossover,5,Automatic,Petrol,7.3,1497,115,433,4,Local assembly
+272,Toyota,Corolla Cross,Hybrid,2024,Used,22000,2070000,Crossover,5,Automatic,Hybrid,4.8,1798,122,487,7,Imported
+273,MG,HS,Luxury,2022,Used,72000,1575000,SUV,5,Automatic,Petrol,7.9,1490,162,463,6,Local assembly
+274,Skoda,Kamiq,Style,2021,Used,87000,1495000,Crossover,5,Automatic,Petrol,6.3,1498,150,400,6,Imported
+275,Nissan,Kicks,Comfort,2022,Used,54000,1045000,Crossover,5,Automatic,Petrol,6.9,1598,118,432,4,Local assembly
+276,Hyundai,Creta,Smart,2024,Used,37000,1480000,Crossover,5,Automatic,Petrol,7.4,1497,115,433,4,Local assembly
+277,BYD,Dolphin,Comfort,2025,Used,14000,1165000,Hatchback,5,Automatic,Electric,14.5,,95,345,6,Imported
+278,Skoda,Kodiaq,Style,2022,Used,74000,2430000,SUV,7,Automatic,Petrol,8.5,1984,190,281,8,Imported
+279,Hyundai,Venue,Premium,2021,Used,55000,915000,Crossover,5,Automatic,Petrol,6.8,998,120,350,6,Imported
+280,Suzuki,Ertiga,GLX,2020,Used,91000,755000,MPV,7,Automatic,Petrol,6.7,1462,103,209,4,Imported
+281,Geely,Emgrand,Luxury,2023,Used,46000,955000,Sedan,5,Automatic,Petrol,6.7,1498,103,420,6,Local assembly
+282,Hyundai,Tucson,Smart,2023,Used,34000,1770000,SUV,5,Automatic,Petrol,7.9,1598,177,539,6,Local assembly
+283,MG,ZS,Luxury,2019,Used,123000,925000,Crossover,5,Automatic,Petrol,7.1,1498,114,448,6,Local assembly
+284,Mitsubishi,Eclipse Cross,Highline,2024,Used,34000,1990000,Crossover,5,Automatic,Petrol,7.5,1499,163,341,7,Imported
+285,Chery,Tiggo 4 Pro,Luxury,2024,Used,23000,1035000,Crossover,5,Automatic,Petrol,7.3,1498,113,400,6,Local assembly
+286,Peugeot,2008,GT,2024,Used,27000,1805000,Crossover,5,Automatic,Petrol,6.5,1199,130,434,6,Imported
+287,Renault,Logan,Intens,2025,Used,19000,950000,Sedan,5,Automatic,Petrol,6.7,1598,103,510,4,Local assembly
+288,Changan,Alsvin,Comfort,2025,Used,18000,850000,Sedan,5,Manual,Petrol,6.2,1498,107,420,2,Imported
+289,Nissan,Kicks,Comfort,2025,Used,11000,1355000,Crossover,5,Automatic,Petrol,6.9,1598,118,432,4,Local assembly
+290,Mitsubishi,Attrage,GLS,2024,Used,23000,920000,Sedan,5,Automatic,Petrol,5.6,1193,78,450,4,Imported
+291,Skoda,Superb,Style,2025,Used,11000,2995000,Sedan,5,Automatic,Petrol,6.9,1498,150,625,8,Imported
+292,Nissan,Qashqai,Comfort,2021,Used,62000,1435000,Crossover,5,Automatic,Petrol,7,1332,140,430,6,Imported
+293,Changan,Alsvin,Comfort,2021,Used,57000,540000,Sedan,5,Manual,Petrol,6.2,1498,107,420,2,Imported
+294,Chery,Tiggo 4 Pro,Comfort,2022,Used,52000,765000,Crossover,5,Automatic,Petrol,7.2,1498,113,400,4,Local assembly
+295,Renault,Sandero Stepway,Life,2023,Used,52000,695000,Hatchback,5,Manual,Petrol,6.5,1598,103,328,2,Local assembly
+296,Nissan,Sunny,Visia,2017,Used,150000,460000,Sedan,5,Manual,Petrol,6.3,1498,99,510,2,Local assembly
+297,Toyota,Camry,Hybrid,2017,Used,108000,1550000,Sedan,5,Automatic,Hybrid,5,2487,208,493,8,Imported
+298,Nissan,Sunny,Visia,2023,Used,49000,775000,Sedan,5,Manual,Petrol,6.3,1498,99,510,2,Local assembly
+299,Haval,H6,Premium,2022,Used,47000,1750000,SUV,5,Automatic,Petrol,8.3,1998,224,600,6,Imported
+300,Chevrolet,Optra,LT,2023,Used,47000,930000,Sedan,5,Automatic,Petrol,7.4,1598,108,400,4,Local assembly
+301,Nissan,Sunny,Sport,2019,Used,127000,695000,Sedan,5,Automatic,Petrol,6.6,1498,99,510,6,Local assembly
+302,Mercedes-Benz,C200,AMG Line,2025,Used,13000,4205000,Sedan,5,Automatic,Petrol,6.7,1496,204,455,7,Imported
+303,Renault,Duster,Intens,2017,Used,120000,670000,Crossover,5,Automatic,Petrol,6.9,1332,130,445,4,Imported
+304,Mitsubishi,Xpander,GLS,2020,Used,77000,755000,MPV,7,Automatic,Petrol,7.1,1499,103,135,2,Imported
+305,Hyundai,Creta,Smart,2022,Used,71000,1165000,Crossover,5,Automatic,Petrol,7.4,1497,115,433,4,Local assembly
+306,Toyota,Corolla,Hybrid,2025,Used,17000,2030000,Sedan,5,Automatic,Hybrid,4.6,1798,122,470,7,Imported
+307,Nissan,Juke,Comfort,2025,Used,19000,1510000,Crossover,5,Automatic,Petrol,6.7,999,114,422,6,Imported
+308,Toyota,RAV4,Adventure,2018,Used,124000,1635000,SUV,5,Automatic,Petrol,8,1987,171,580,7,Imported
+309,BYD,Seal,Design,2023,Used,28000,1780000,Sedan,5,Automatic,Electric,16.5,,313,400,8,Imported
+310,Hyundai,Accent,GL,2019,Used,71000,595000,Sedan,5,Manual,Petrol,6.3,1591,123,470,2,Local assembly
+311,Ford,Territory,Trend,2025,Used,17000,1865000,Crossover,5,Automatic,Petrol,7.3,1498,143,448,6,Imported
+312,Hyundai,Elantra,Smart,2018,Used,85000,820000,Sedan,5,Automatic,Petrol,6.9,1591,123,474,4,Local assembly
+313,Toyota,Corolla Cross,Smart,2024,Used,24000,1665000,Crossover,5,Automatic,Petrol,7.2,1798,140,487,6,Imported
+314,MG,MG4,Luxury,2025,Used,16000,1665000,Hatchback,5,Automatic,Electric,16,,201,363,6,Imported
+315,Kia,Cerato,LX,2020,Used,100000,785000,Sedan,5,Automatic,Petrol,6.9,1591,123,502,4,Local assembly
+316,Peugeot,2008,GT,2018,Used,117000,1120000,Crossover,5,Automatic,Petrol,6.5,1199,130,434,6,Imported
+317,Kia,Picanto,LX,2025,Used,13000,795000,Hatchback,5,Manual,Petrol,5.5,1248,84,255,2,Local assembly
+318,Chevrolet,Captiva,LT,2024,Used,26000,1505000,SUV,7,Automatic,Petrol,8,1490,170,200,6,Imported
+319,Chevrolet,Groove,LT,2024,Used,31000,1150000,Crossover,5,Automatic,Petrol,7.2,1498,105,380,4,Imported
+320,Jetour,Dashing,Comfort,2025,Used,11000,1700000,Crossover,5,Automatic,Petrol,7.5,1498,147,408,6,Imported
+321,Renault,Logan,Life,2021,Used,91000,570000,Sedan,5,Manual,Petrol,6.3,1598,103,510,2,Local assembly
+322,Geely,Coolray,Comfort,2023,Used,49000,1300000,Crossover,5,Automatic,Petrol,7,1477,177,330,6,Local assembly
+323,Toyota,Corolla,Comfort,2020,Used,59000,1095000,Sedan,5,Automatic,Petrol,7.3,1987,169,470,6,Local assembly
+324,Mitsubishi,Outlander,Highline,2020,Used,88000,1760000,SUV,7,Automatic,Petrol,8.2,2360,165,128,7,Imported
+325,MG,MG6,Luxury,2021,Used,88000,1040000,Sedan,5,Automatic,Petrol,7.4,1490,162,486,6,Imported
+326,Hyundai,Elantra,Comfort,2020,Used,70000,1010000,Sedan,5,Automatic,Petrol,7,1591,123,474,6,Local assembly
+327,Toyota,Yaris,Comfort,2021,Used,71000,855000,Hatchback,5,Automatic,Petrol,6,1496,106,286,4,Imported
+328,Hyundai,Tucson,Smart,2020,Used,83000,1345000,SUV,5,Automatic,Petrol,7.9,1598,177,539,6,Local assembly
+329,BYD,Song Plus DM-i,Premium,2025,Used,14000,1945000,SUV,5,Automatic,Hybrid,4.5,1498,194,520,6,Imported
+330,Haval,Jolion,Comfort,2021,Used,65000,1105000,Crossover,5,Automatic,Petrol,7.4,1498,143,430,6,Imported
+331,Hyundai,Santa Fe,Premium,2022,Used,57000,2860000,SUV,7,Automatic,Petrol,9.8,2497,281,130,7,Imported
+332,Toyota,Fortuner,GX,2024,Used,23000,3185000,SUV,7,Automatic,Petrol,9.8,2694,163,200,7,Imported
+333,Kia,Seltos,LX,2020,Used,99000,950000,Crossover,5,Automatic,Petrol,7.3,1497,115,433,4,Local assembly
+334,Ford,Territory,Titanium,2023,Used,49000,1670000,Crossover,5,Automatic,Petrol,7.4,1498,143,448,6,Imported
+335,Toyota,Corolla,Hybrid,2023,Used,43000,1830000,Sedan,5,Automatic,Hybrid,4.6,1798,122,470,7,Imported
+336,Toyota,Yaris,Comfort,2018,Used,96000,675000,Hatchback,5,Automatic,Petrol,6,1496,106,286,4,Imported
+337,Toyota,Hilux,Double Cab GLX,2021,Used,72000,1960000,Pickup,5,Automatic,Diesel,8.6,2755,201,800,7,Imported
+338,Renault,Duster,Life,2019,Used,116000,715000,Crossover,5,Manual,Petrol,7.4,1598,114,445,2,Imported
+339,Kia,Sonet,LX,2020,Used,82000,835000,Crossover,5,Automatic,Petrol,6.9,1497,115,392,4,Local assembly
+340,Nissan,Qashqai,Comfort,2019,Used,81000,1290000,Crossover,5,Automatic,Petrol,7,1332,140,430,6,Imported
+341,Mitsubishi,Attrage,GLS,2018,Used,104000,565000,Sedan,5,Automatic,Petrol,5.6,1193,78,450,4,Imported
+342,Kia,Cerato,LX,2017,Used,154000,610000,Sedan,5,Automatic,Petrol,6.9,1591,123,502,4,Local assembly
+343,Ford,Territory,Trend,2022,Used,41000,1485000,Crossover,5,Automatic,Petrol,7.3,1498,143,448,6,Imported
+344,Geely,Emgrand,Comfort,2024,Used,30000,890000,Sedan,5,Automatic,Petrol,6.6,1498,103,420,4,Local assembly
+345,Nissan,Qashqai,Top,2024,Used,30000,2170000,Crossover,5,Automatic,Petrol,7.2,1332,158,430,6,Imported
+346,Skoda,Octavia,Sportline,2018,Used,89000,1290000,Sedan,5,Automatic,Petrol,6,1498,150,600,8,Imported
+347,Hyundai,Creta,Smart,2018,Used,86000,780000,Crossover,5,Automatic,Petrol,7.4,1497,115,433,4,Local assembly
+348,Nissan,Sentra,Comfort,2024,Used,23000,1270000,Sedan,5,Automatic,Petrol,6.9,1598,118,428,6,Local assembly
+349,Chery,Tiggo 7 Pro,Luxury,2024,Used,23000,1475000,Crossover,5,Automatic,Petrol,7.6,1498,147,475,6,Local assembly
+350,Hyundai,Venue,Comfort,2020,Used,104000,805000,Crossover,5,Automatic,Petrol,6.7,998,120,350,4,Imported
+351,Kia,Cerato,LX,2019,Used,105000,780000,Sedan,5,Automatic,Petrol,6.9,1591,123,502,4,Local assembly
+352,Jetour,X90 Plus,Luxury,2024,Used,27000,2045000,SUV,7,Automatic,Petrol,9,1598,197,320,6,Imported
+353,Toyota,Raize,Premium,2023,Used,42000,1340000,Crossover,5,Automatic,Petrol,6.3,998,98,369,6,Imported
+354,Chevrolet,Groove,LT,2021,Used,89000,830000,Crossover,5,Automatic,Petrol,7.2,1498,105,380,4,Imported
+355,Hyundai,Venue,Comfort,2024,Used,30000,1180000,Crossover,5,Automatic,Petrol,6.7,998,120,350,4,Imported
+356,Ford,Territory,Trend,2024,Used,33000,1695000,Crossover,5,Automatic,Petrol,7.3,1498,143,448,6,Imported
+357,Hyundai,Elantra,Comfort,2025,Used,18000,1670000,Sedan,5,Automatic,Petrol,7,1591,123,474,6,Local assembly
+358,Hyundai,Elantra,Comfort,2023,Used,42000,1410000,Sedan,5,Automatic,Petrol,7,1591,123,474,6,Local assembly
+359,Kia,Sportage,Comfort,2022,Used,49000,1350000,SUV,5,Automatic,Petrol,8.2,1598,177,543,6,Local assembly
+360,Kia,Sonet,LX,2021,Used,80000,895000,Crossover,5,Automatic,Petrol,6.9,1497,115,392,4,Local assembly
+361,Toyota,Yaris,Smart,2023,Used,44000,1200000,Hatchback,5,Automatic,Petrol,6.1,1496,106,286,6,Imported
+362,Nissan,Qashqai,Top,2022,Used,41000,1800000,Crossover,5,Automatic,Petrol,7.2,1332,158,430,6,Imported
+363,Geely,Coolray,Comfort,2024,Used,18000,1485000,Crossover,5,Automatic,Petrol,7,1477,177,330,6,Local assembly
+364,Mitsubishi,Xpander,GLS,2025,Used,11000,1260000,MPV,7,Automatic,Petrol,7.1,1499,103,135,2,Imported
+365,Toyota,Hilux,Double Cab GLX,2024,Used,33000,2815000,Pickup,5,Automatic,Diesel,8.6,2755,201,800,7,Imported
+366,Hyundai,Tucson,Premium,2025,Used,12000,2305000,SUV,5,Automatic,Petrol,8.1,1598,177,539,6,Local assembly
+367,Mitsubishi,Outlander,Highline,2024,Used,37000,2405000,SUV,7,Automatic,Petrol,8.2,2360,165,128,7,Imported
+368,Skoda,Octavia,Sportline,2020,Used,73000,1490000,Sedan,5,Automatic,Petrol,6,1498,150,600,8,Imported
+369,Suzuki,Dzire,GL,2023,Used,57000,600000,Sedan,5,Manual,Petrol,5.3,1197,82,378,2,Imported
+370,Changan,CS75 Plus,Luxury,2024,Used,31000,1770000,SUV,5,Automatic,Petrol,7.9,1498,181,400,6,Imported
+371,Hyundai,Accent,GL,2021,Used,59000,725000,Sedan,5,Manual,Petrol,6.3,1591,123,470,2,Local assembly
+372,Peugeot,301,Active,2024,Used,29000,855000,Sedan,5,Manual,Petrol,6.3,1587,115,506,2,Local assembly
+373,Nissan,Sunny,Visia,2025,Used,10000,935000,Sedan,5,Manual,Petrol,6.3,1498,99,510,2,Local assembly
+374,Kia,Soluto,EX,2025,Used,13000,1025000,Sedan,5,Automatic,Petrol,6.3,1368,94,475,4,Local assembly
+375,Lada,Vesta,Comfort,2025,Used,9000,700000,Sedan,5,Manual,Petrol,7,1596,106,480,2,Imported
+376,Chery,Omoda 5,Luxury,2025,Used,16000,1700000,Crossover,5,Automatic,Petrol,7.7,1598,186,370,6,Imported
+377,Toyota,Fortuner,GX,2025,Used,18000,3495000,SUV,7,Automatic,Petrol,9.8,2694,163,200,7,Imported
+378,Mitsubishi,Xpander,GLS,2021,Used,57000,890000,MPV,7,Automatic,Petrol,7.1,1499,103,135,2,Imported
+379,Geely,Coolray,Comfort,2020,Used,82000,950000,Crossover,5,Automatic,Petrol,7,1477,177,330,6,Local assembly
+380,Changan,Uni-T,Sport,2024,Used,31000,1700000,Crossover,5,Automatic,Petrol,7.6,1498,188,380,6,Imported
+381,Jetour,X70 Plus,Luxury,2023,Used,28000,1460000,SUV,7,Automatic,Petrol,8.5,1499,156,290,6,Imported
+382,Toyota,Fortuner,GX,2018,Used,107000,1955000,SUV,7,Automatic,Petrol,9.8,2694,163,200,7,Imported
+383,Renault,Logan,Life,2024,Used,21000,705000,Sedan,5,Manual,Petrol,6.3,1598,103,510,2,Local assembly
+384,Kia,Cerato,LX,2021,Used,80000,895000,Sedan,5,Automatic,Petrol,6.9,1591,123,502,4,Local assembly
+385,MG,ZS,Comfort,2025,Used,16000,1335000,Crossover,5,Automatic,Petrol,7,1498,114,448,4,Local assembly
+386,Renault,Logan,Intens,2022,Used,71000,730000,Sedan,5,Automatic,Petrol,6.7,1598,103,510,4,Local assembly
+387,Chevrolet,Groove,LT,2025,Used,10000,1115000,Crossover,5,Automatic,Petrol,7.2,1498,105,380,4,Imported
+388,Mercedes-Benz,CLA 200,Progressive,2024,Used,38000,3595000,Sedan,5,Automatic,Petrol,6.1,1332,163,460,7,Imported
+389,BYD,Song Plus DM-i,Premium,2022,Used,64000,1460000,SUV,5,Automatic,Hybrid,4.5,1498,194,520,6,Imported
+390,Changan,CS35 Plus,Comfort,2021,Used,48000,895000,Crossover,5,Automatic,Petrol,7.2,1397,156,340,4,Imported
+391,Toyota,Hilux,Double Cab GL,2023,Used,43000,2025000,Pickup,5,Manual,Diesel,8.4,2393,150,800,3,Imported
+392,Renault,Duster,Intens,2019,Used,69000,800000,Crossover,5,Automatic,Petrol,6.9,1332,130,445,4,Imported
+393,Mitsubishi,Xpander,Cross,2021,Used,74000,1040000,MPV,7,Automatic,Petrol,7.3,1499,103,135,4,Imported
+394,Hyundai,Venue,Premium,2024,Used,23000,1225000,Crossover,5,Automatic,Petrol,6.8,998,120,350,6,Imported
+395,Suzuki,Swift,GLX,2024,Used,32000,860000,Hatchback,5,Automatic,Petrol,5.6,1197,82,265,4,Imported
+396,Hyundai,Accent,GL,2024,Used,38000,1020000,Sedan,5,Manual,Petrol,6.3,1591,123,470,2,Local assembly
+397,Toyota,Raize,Comfort,2023,Used,41000,1140000,Crossover,5,Automatic,Petrol,6.2,998,98,369,4,Imported
+398,Peugeot,3008,Allure,2018,Used,118000,1350000,SUV,5,Automatic,Petrol,6.7,1598,165,520,6,Imported
+399,Suzuki,Ertiga,GL,2023,Used,44000,815000,MPV,7,Manual,Petrol,6.4,1462,103,209,2,Imported
+400,Chery,Arrizo 5,Comfort,2024,Used,36000,890000,Sedan,5,Automatic,Petrol,6.6,1498,113,450,4,Local assembly
