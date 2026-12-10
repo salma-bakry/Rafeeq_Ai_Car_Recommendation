@@ -1,0 +1,17 @@
+[tool.black]
+line-length = 80
+
+[tool.pylint.main]
+# Google Python Style Guide settings (subset).
+init-hook = "import sys; sys.path.insert(0, '.')"
+
+[tool.pylint.format]
+max-line-length = 80
+indent-string = "    "
+
+[tool.pylint.basic]
+good-names = ["i", "j", "k", "e", "f", "df", "_"]
+docstring-min-length = 10
+
+[tool.pylint."messages control"]
+disable = ["too-many-locals", "too-many-return-statements", "too-many-branches", "too-many-statements", "too-few-public-methods", "fixme", "too-many-arguments", "too-many-positional-arguments", "unused-argument", "duplicate-code"]
